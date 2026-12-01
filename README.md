@@ -201,6 +201,14 @@
 > 
 > **~haruki murakami**
 
+> *"And when you look long into an abyss, the abyss also looks into you."*
+> 
+> **~Friedrich Wilhelm**
+
+> *"In all things it is better to hope than to despair."*
+> 
+> **~Johann Wolfgang**
+
 </details>
 
 <br>
@@ -212,29 +220,33 @@
   </p>
 
   <div align="center">
-    <img src="images/secrets/m1.jpg" width="380" height="420" />&nbsp;
-    <img src="images/secrets/m7.png" width="380" height="420" />
+    <img src="images/secrets/m1.jpg" width="380" height="482" />&nbsp;
+    <img src="images/secrets/m2.jpg" width="380" height="482" />
     <br/>
-    <img src="images/secrets/m2.jpg" width="380" height="320" />&nbsp;
-    <img src="images/secrets/m8.png" width="380" height="320" />
+    <img src="images/secrets/m7.png" width="380" height="482" />&nbsp;
+    <img src="images/secrets/m8.png" width="380" height="482" />
     <br>
-    <img src="images/secrets/m3.jpg" width="380" height="420" />&nbsp;
-    <img src="images/secrets/m9.png" width="380" height="420" />
+    <img src="images/secrets/m3.jpg" width="380" height="482" />&nbsp;
+    <img src="images/secrets/m9.png" width="380" height="482" />
+    <br>
+    <img src="images/secrets/m15.png" width="380" height="482" />&nbsp;
+    <img src="images/secrets/m14.png" width="380" height="482" />
+    <br>
+    <img src="images/secrets/m16.jpeg" width="380" height="482" />
   </div>
 
   <br> <br> <br>
 
 
-  <h3 > </h3>
   <div align="center">
-  <img src="images/secrets/m6.png" width="380" height="320" />&nbsp;
-  <img src="images/secrets/m10.png" width="380" height="320" />
+  <img src="images/secrets/m6.png" width="380" height="482" />&nbsp;
+  <img src="images/secrets/m10.png" width="380" height="482" />
   <br>
-  <img src="images/secrets/m4.jpg" width="380" height="320" />&nbsp;
-  <img src="images/secrets/m5.png" width="380" height="320" />
+  <img src="images/secrets/m4.jpg" width="380" height="482" />&nbsp;
+  <img src="images/secrets/m5.png" width="380" height="482" />
   <br>
-  <img src="images/secrets/m11.png" width="380" height="320" />&nbsp;
-  <img src="images/secrets/m12.png" width="380" height="320" />
+  <img src="images/secrets/m11.png" width="380" height="482" />&nbsp;
+  <img src="images/secrets/m12.png" width="380" height="482" />
   </div>
 
   <br><br>
@@ -242,7 +254,7 @@
   <details>
     <summary> </summary>
     <div align="center">
-     <img src="images/secrets/m13.jfif" width="380" height="320" />>
+     <img src="images/secrets/m13.jfif" width="380" height="482" />>
     </div>
   </details>
 
